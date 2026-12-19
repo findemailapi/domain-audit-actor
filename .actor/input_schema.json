@@ -1,0 +1,1 @@
+{"title":"Company domains","type":"object","schemaVersion":1,"properties":{"domains":{"title":"Domains","type":"array","description":"Enter up to 25 ASCII domains, one per item. Do not submit addresses or URLs.","editor":"stringList","items":{"type":"string"},"prefill":["example.org","findemailapi.com"]}},"required":["domains"]}
